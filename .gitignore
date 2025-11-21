@@ -1,0 +1,68 @@
+# ============================
+# Python Ignore
+# ============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+pip-wheel-metadata/
+
+# ============================
+# Virtual Environment
+# ============================
+venv/
+env/
+.venv/
+ENV/
+*.virtualenv
+
+# ============================
+# Logs & Temp
+# ============================
+*.log
+*.tmp
+*.swp
+*.swo
+tmp/
+logs/
+
+# ============================
+# VSCode
+# ============================
+.vscode/
+.vscode-server/
+.history/
+.code-workspace
+
+# ============================
+# OS / Editor
+# ============================
+.DS_Store
+Thumbs.db
+
+# ============================
+# Python runtime
+# ============================
+*.pid
+*.pid.lock
+
+# ============================
+# Sensitive Files
+# ============================
+*.env
+.env.*
+*.key
+*.secret
+secrets/
+
+# ============================
+# Uvicorn / FastAPI
+# ============================
+*.db
+*.sqlite
+__pycache__/
